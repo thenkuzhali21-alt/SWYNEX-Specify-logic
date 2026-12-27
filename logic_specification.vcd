@@ -1,0 +1,135 @@
+$date
+	Sun Dec 27 05:22:45 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module logic_specification_tb $end
+$var wire 1 ! output_y $end
+$var reg 1 " enable $end
+$var reg 1 # input_a $end
+$var reg 1 $ input_b $end
+$var reg 1 % reset $end
+$var integer 32 & fail_count [31:0] $end
+$var integer 32 ' i [31:0] $end
+$var integer 32 ( pass_count [31:0] $end
+$scope module dut $end
+$var wire 1 " enable $end
+$var wire 1 # input_a $end
+$var wire 1 $ input_b $end
+$var wire 1 ! output_y $end
+$var wire 1 % reset $end
+$upscope $end
+$scope task validate_inputs $end
+$var integer 32 ) a [31:0] $end
+$var integer 32 * b [31:0] $end
+$var integer 32 + e [31:0] $end
+$var integer 32 , r [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ,
+bx +
+bx *
+bx )
+b0 (
+b0 '
+b0 &
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1$
+b1 '
+b1 (
+#20000
+1#
+0$
+b10 '
+b10 (
+#30000
+1$
+b11 '
+b11 (
+#40000
+1"
+0#
+0$
+b100 '
+b100 (
+#50000
+1$
+b101 '
+b101 (
+#60000
+1#
+0$
+b110 '
+b110 (
+#70000
+1!
+1$
+b111 '
+b111 (
+#80000
+0!
+1%
+0"
+0#
+0$
+b1000 '
+b1000 (
+#90000
+1$
+b1001 '
+b1001 (
+#100000
+1#
+0$
+b1010 '
+b1010 (
+#110000
+1$
+b1011 '
+b1011 (
+#120000
+1"
+0#
+0$
+b1100 '
+b1100 (
+#130000
+1$
+b1101 '
+b1101 (
+#140000
+1#
+0$
+b1110 '
+b1110 (
+#150000
+1$
+b1111 '
+b1111 (
+#160000
+1!
+0%
+b10000 '
+b10000 (
+#170000
+b1 *
+b10 )
+b1 +
+b0 ,
+#180000
