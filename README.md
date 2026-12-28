@@ -21,8 +21,6 @@ The output becomes HIGH only when reset is LOW and all three other inputs are HI
 - `validation-template.csv` – Supplied validation template.
 - `truth_table.csv` – Completed truth table.
 - `validation_results.csv` – Validation test results.
-- `logic_specification.v` – Verilog design.
-- `logic_specification_tb.v` – Verilog testbench.
 - `assumptions.md` – Design assumptions and limitations.
 - `evidence/` – Simulation and validation screenshots.
 
